@@ -1,0 +1,13 @@
+{
+  "XNT": {
+    "name": "Neptune Privacy ($XNT)",
+    "engine_type": "binary_linux",
+    "download_url": "https://github.com/gokyuzugokturk/igotek-xnt-miner/releases/download/v2.0.0/igotek-xnt-linux.tar.gz",
+    "executable": "igotek-miner",
+    "chmod_needed": true,
+    "setup_cmd": "sudo sysctl -w vm.nr_hugepages=3072",
+    "launch_cmd_template": "./igotek-miner --pool {pool} --wallet {wallet} --worker {worker}",
+    "default_pool": "stratum+tcp://xnt.drpool.io:30120",
+    "info_link": "https://github.com/gokyuzugokturk/igotek-xnt-miner"
+  }
+}
